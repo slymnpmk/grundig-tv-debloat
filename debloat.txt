@@ -1,0 +1,19 @@
+# Grundig Android TV 11 (Arcelik "sinchon" board). Background services only.
+# Keep com.fusion.android.tv.demo ENABLED: it handles the remote's Input key.
+
+# telemetry and partner installs
+com.google.android.feedback
+com.google.android.partnersetup
+android.autoinstalls.config.arcelik.an
+com.mstar.android.tv.disclaimercustomization
+com.google.android.onetimeinitializer
+com.google.android.apps.nbu.smartconnect.tv
+
+# unused sync and providers
+com.google.android.syncadapters.calendar
+com.android.providers.calendar
+com.android.providers.contacts
+com.android.providers.userdictionary
+com.android.wallpaperbackup
+com.android.printspooler
+com.android.se
