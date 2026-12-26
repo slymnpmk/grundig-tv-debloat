@@ -19,7 +19,7 @@ grep -v '^#' debloat.txt | grep . | while read -r p; do adb shell -n pm disable-
 grep -v '^#' debloat.txt | grep . | while read -r p; do adb shell -n pm enable "$p"; done
 ```
 
-`com.fusion.android.tv.demo` açık kalmalı: kumandanın Giriş tuşunu o yönetiyor.
+`fusion.android.tv.demo` açık kalmalı: kumandanın Giriş tuşunu o yönetiyor.
 
 ## Sade ana ekran
 

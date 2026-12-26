@@ -19,7 +19,7 @@ grep -v '^#' debloat.txt | grep . | while read -r p; do adb shell -n pm disable-
 grep -v '^#' debloat.txt | grep . | while read -r p; do adb shell -n pm enable "$p"; done
 ```
 
-Keep `com.fusion.android.tv.demo` enabled: it handles the remote's Input key.
+Keep `fusion.android.tv.demo` enabled: it handles the remote's Input key.
 
 ## Clean launcher
 

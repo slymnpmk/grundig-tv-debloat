@@ -1,5 +1,5 @@
 # Grundig Android TV 11 (Arcelik "sinchon" board). Background services only.
-# Keep com.fusion.android.tv.demo ENABLED: it handles the remote's Input key.
+# Keep fusion.android.tv.demo ENABLED: it handles the remote's Input key.
 
 # telemetry and partner installs
 com.google.android.feedback
